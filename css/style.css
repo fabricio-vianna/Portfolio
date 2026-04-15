@@ -127,23 +127,40 @@ h2.section-title {
     color: var(--text-highlight);
 }
 
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: var(--spacing-md);
-    margin-bottom: var(--spacing-md);
+.carousel-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.carousel-viewport {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.4s ease;
+    will-change: transform;
 }
 
 .project-card {
+    flex: 0 0 100%;
+    max-width: 100%;
+
+    min-height: 340px;
+
     background: var(--bg-card);
     padding: var(--spacing-md);
     border-radius: 15px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .project-card:hover {
-    transform: translateY(-10px);
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
 }
 
@@ -187,13 +204,13 @@ h2.section-title {
 }
 
 .project-links a {
+    font-size: 22px;
     color: var(--text-highlight);
-    font-size: 1.5rem;
-    transition: color 0.3s ease, transform 0.3s ease;
+    transition: 0.3s;
 }
 
 .project-links a:hover {
-    color: var(--text-light);
+    color: white;
     transform: scale(1.2);
 }
 
@@ -210,7 +227,9 @@ h2.section-title {
     padding: var(--spacing-md);
     border-radius: 10px;
     text-align: center;
-    transition: transform 0.3s ease, background 0.3s ease;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
 }
 
 .skill-item:hover {
@@ -234,7 +253,9 @@ h2.section-title {
 .social-links a {
     color: var(--text-highlight);
     font-size: 2.5rem;
-    transition: color 0.3s ease, transform 0.3s ease;
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
 }
 
 .social-links a:hover {
@@ -268,6 +289,42 @@ h2.section-title {
 .contact-btn:hover {
     background: var(--text-highlight);
     color: var(--bg-primary);
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: transparent;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.prev {
+    left: -25px;
+}
+
+.next {
+    right: -25px;
+}
+
+.carousel-btn:hover {
+    background: var(--bg-primary);
+}
+
+.prev {
+    left: -10px;
+}
+
+.next {
+    right: -10px;
 }
 
 footer {
