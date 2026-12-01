@@ -1,404 +1,234 @@
 <!doctype html>
-<html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Fabricio Vianna - Desenvolvedor Back-End</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@700&display=swap"
-            rel="stylesheet"
-        />
-        <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        />
-        <link rel="stylesheet" href="css/style.css" />
-        <script src="js/script.js"></script>
-    </head>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fabricio Vianna | Desenvolvedor Back-End Java</title>
+<meta name="description" content="Portfólio de Fabricio Vianna, estudante de Sistemas de Informação na PUC Minas em formação como desenvolvedor Back-End Java. APIs REST com Spring Boot, JPA, JDBC, PostgreSQL, MySQL e MongoDB." />
+<meta name="theme-color" content="#0c121c" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Fabricio Vianna | Desenvolvedor Back-End Java" />
+<meta property="og:description" content="Estudante de Sistemas de Informação na PUC Minas. APIs REST e aplicações back-end com Java e Spring Boot." />
+<meta property="og:url" content="https://fabricio-vianna.github.io/Portfolio/" />
+<link rel="canonical" href="https://fabricio-vianna.github.io/Portfolio/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c121c'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%23d9a441'%3EFV%3C/text%3E%3C/svg%3E" />
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+</svg>
 
-    <body>
-        <div class="container">
-            <header>
-                <div class="logo"><img src="images/Logo.png" alt="Logo" /></div>
-                <nav>
-                    <a href="#projects">Projects</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#contact">Contact</a>
-                    <button class="theme-toggle" onclick="toggleTheme()">
-                        <i class="fas fa-moon"></i>
-                    </button>
-                </nav>
-            </header>
+<a class="skip" href="#main">Pular para o conteúdo</a>
 
-            <section class="hero">
-                <h1>Oi, eu sou <span>Fabricio Vianna</span></h1>
-                <h2>Desenvolvedor Back-End</h2>
-                <p>
-                    Estudante de Sistemas de Informação na PUC Minas, 22 anos.
-                    Tenho foco em desenvolvimento Back-End com Java e Spring Boot,
-                    buscando transformar meus conhecimentos em soluções bem
-                    estruturadas, eficientes e fáceis de manter.
-                </p>
-            </section>
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Fabricio Vianna</a>
+    <nav id="nav" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#formacao">Formação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="icon-btn" id="theme" type="button" aria-label="Ativar tema claro"><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg></button>
+    <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
 
-            <section id="projects">
-                <h2 class="section-title">Projetos</h2>
-                <div class="carousel-container">
-                    <button class="carousel-btn prev">&#10094;</button>
-
-                    <div class="carousel-viewport">
-                        <div class="carousel-track">
-                            <div class="project-card">
-                                <h3>Personal Finance API</h3>
-                                <p>
-                                    API REST para gerenciamento financeiro pessoal,
-                                    desenvolvida com Java e Spring Boot, com
-                                    autenticação, autorização, persistência de dados
-                                    e organização em camadas.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">Spring Boot</span>
-                                    <span class="tech-tag">JPA/Hibernate</span>
-                                    <span class="tech-tag">PostgreSQL</span>
-                                    <span class="tech-tag">JWT</span>
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Principal projeto Back-End, demonstrando
-                                    desenvolvimento de APIs REST, persistência e
-                                    segurança
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/fabricio-vianna/personal-finance-api"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>SchoolMaster</h3>
-                                <p>
-                                    Sistema de gestão acadêmica completo em
-                                    Java, incluindo cursos, disciplinas, alunos,
-                                    professores, avaliações e boletins.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">POO</span>
-                                    <span class="tech-tag">Coleções</span>
-                                    <span class="tech-tag"
-                                        >Lógica de Sistemas</span
-                                    >
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Mostra capacidade de desenvolver sistemas
-                                    complexos e completos
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/fabricio-vianna/SchoolMaster"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>Chess System</h3>
-                                <p>
-                                    Sistema de jogo de xadrez desenvolvido em
-                                    Java, executado via console, com
-                                    implementação completa das regras oficiais,
-                                    incluindo movimentos especiais como roque,
-                                    en passant e promoção de peões.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">POO</span>
-                                    <span class="tech-tag"
-                                        >Estruturas de Dados</span
-                                    >
-                                    <span class="tech-tag">Lógica de Jogo</span>
-                                </div>
-                                <p class="project-highlight">
-                                    ♟️ Demonstra domínio de orientação a
-                                    objetos, regras de negócio complexas e
-                                    modelagem de sistemas
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/fabricio-vianna/chess-system-java/tree/main"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>JDBC CRUD – Seller & Department</h3>
-                                <p>
-                                    Aplicação Java com JDBC e padrão DAO para
-                                    CRUD completo de vendedores e departamentos,
-                                    com tratamento de exceções customizadas e
-                                    testes automatizados.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">JDBC</span>
-                                    <span class="tech-tag">MySQL</span>
-                                    <span class="tech-tag">DAO</span>
-                                    <span class="tech-tag">POO</span>
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Demonstra habilidades avançadas em
-                                    back-end e manipulação de banco de dados
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/fabricio-vianna/jdbc-crud-seller-department/tree/master"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>Cost of Production Calculator</h3>
-                                <p>
-                                    Calculadora em Java que determina o custo de
-                                    produção de produtos finais, incluindo
-                                    ingredientes, receitas e embalagens, com
-                                    sugestão de preço de venda.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">POO</span>
-                                    <span class="tech-tag"
-                                        >Lógica de Negócios</span
-                                    >
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Excelente para demonstrar aplicação
-                                    prática de lógica de negócios em Java
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/fabricio-vianna/cost-of-production-calculator"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>Abrigo de Animais</h3>
-                                <p>
-                                    Simulação de adoção de animais em
-                                    Node.js/JavaScript, com regras de
-                                    preferência, limite de adoção e testes
-                                    automatizados.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">JavaScript</span>
-                                    <span class="tech-tag">Node.js</span>
-                                    <span class="tech-tag">Jest</span>
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Demonstra habilidades em desenvolvimento
-                                    back-end e testes automatizados
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/fabricio-vianna/desafio-fabricio-vianna-2025"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>Tô Lendo</h3>
-                                <p>
-                                    Plataforma web inspirada no Skoob para
-                                    cadastro e exibição de livros por gênero,
-                                    com interface intuitiva e responsiva.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">HTML</span>
-                                    <span class="tech-tag">CSS</span>
-                                    <span class="tech-tag">JavaScript</span>
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Demonstra habilidades em front-end e
-                                    desenvolvimento web completo
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/ICEI-PUC-Minas-PMV-SI/pmv-si-2025-1-pe1-t5-g2-turma5"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>Saúde Agendada</h3>
-                                <p>
-                                    Solução de agendamento de consultas e exames
-                                    no sistema público de saúde, com modelagem
-                                    de processos e arquitetura de dados no Sidel
-                                    One.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Low-code</span>
-                                    <span class="tech-tag">Sidel One</span>
-                                    <span class="tech-tag">SQL</span>
-                                    <span class="tech-tag">NoSQL</span>
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Mostra capacidade de análise de processos
-                                    e soluções corporativas
-                                </p>
-                                <div class="project-links">
-                                    <a
-                                        href="https://github.com/ICEI-PUC-Minas-PMV-SI/pmv-si-2025-2-pe2-t4-saudeagendada"
-                                        target="_blank"
-                                        title="GitHub"
-                                        ><i class="fab fa-github"></i
-                                    ></a>
-                                </div>
-                            </div>
-
-                            <div class="project-card">
-                                <h3>E-Bear</h3>
-                                <p>
-                                    Projeto de inclusão educacional, focado em
-                                    documentação, pesquisa de mercado e ideação
-                                    de soluções inovadoras.
-                                </p>
-                                <div class="project-tech">
-                                    <span class="tech-tag">Pesquisa</span>
-                                    <span class="tech-tag">Documentação</span>
-                                    <span class="tech-tag"
-                                        >Design Thinking</span
-                                    >
-                                </div>
-                                <p class="project-highlight">
-                                    💼 Demonstra habilidades em planejamento e
-                                    documentação de projetos
-                                </p>
-                            </div>
-                        </div>
-                        <button class="carousel-btn next">&#10095;</button>
-                    </div>
-                </div>
-            </section>
-
-            <section id="skills">
-                <h2 class="section-title">Habilidades</h2>
-                <div class="skills-grid">
-                    <div class="skill-item">
-                        <i class="fab fa-java"></i>
-                        <p>Java</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-js"></i>
-                        <p>JavaScript</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-node"></i>
-                        <p>Node.js</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-database"></i>
-                        <p>SQL</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fas fa-database"></i>
-                        <p>NoSQL</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-html5"></i>
-                        <p>HTML</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-css3-alt"></i>
-                        <p>CSS</p>
-                    </div>
-                    <div class="skill-item">
-                        <i class="fab fa-git-alt"></i>
-                        <p>Git</p>
-                    </div>
-                </div>
-            </section>
-
-            <section>
-                <h2 class="section-title">Find me on</h2>
-                <div class="social-links">
-                    <a
-                        href="https://github.com/fabricio-vianna"
-                        target="_blank"
-                        title="GitHub"
-                        ><i class="fab fa-github"></i
-                    ></a>
-                    <a
-                        href="https://www.linkedin.com/in/fabricio-vianna/"
-                        target="_blank"
-                        title="LinkedIn"
-                        ><i class="fab fa-linkedin"></i
-                    ></a>
-                    <a
-                        href="https://www.tiktok.com/@dev.vianna"
-                        target="_blank"
-                        title="TikTok"
-                        ><i class="fab fa-tiktok"></i
-                    ></a>
-                    <a
-                        href="https://www.instagram.com/_fabricio.vianna_/"
-                        target="_blank"
-                        title="Instagram"
-                        ><i class="fab fa-instagram"></i
-                    ></a>
-                </div>
-            </section>
-
-            <section id="contact">
-                <h2 class="section-title">Contato</h2>
-                <div class="contact-buttons">
-                    <a
-                        href="mailto:fab.vianna.1976@gmail.com"
-                        target="_blank"
-                        class="contact-btn"
-                    >
-                        <i class="fas fa-envelope"></i>
-                        Me envie um email
-                    </a>
-                    <a
-                        href="https://wa.me/5521981156786?text=Olá!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
-                        class="contact-btn"
-                        target="_blank"
-                    >
-                        <i class="fas fa-comment"></i>
-                        Me mande uma mensagem
-                    </a>
-                </div>
-            </section>
-
-            <footer>
-                <p>Criado por Fabricio</p>
-            </footer>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="status">Em busca do primeiro estágio em Back-End Java</p>
+        <h1>Fabricio Vianna</h1>
+        <p class="role">Desenvolvedor Back-End Java em formação</p>
+        <p class="lead">Estudante de Sistemas de Informação na PUC Minas. Desenvolvo APIs REST e aplicações back-end com Java, Spring Boot e bancos de dados relacionais e NoSQL.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos">Ver projetos</a>
+          <a class="btn" href="https://github.com/fabricio-vianna" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Acessar GitHub</a>
+          <a class="btn" href="#contato">Entrar em contato</a>
         </div>
-    </body>
-</html>
+      </div>
+      <figure class="endpoints">
+        <figcaption>Alguns endpoints da Personal Finance API</figcaption>
+        <ul>
+          <li><span class="m post">POST</span><span>/auth/login</span></li>
+          <li><span class="m get">GET</span><span>/transactions</span></li>
+          <li><span class="m get">GET</span><span>/reports/balance</span></li>
+          <li><span class="m get">GET</span><span>/reports/monthly</span></li>
+        </ul>
+      </figure>
+    </div>
+  </section>
 
+  <section id="sobre" class="block">
+    <div class="wrap about">
+      <h2>Sobre mim</h2>
+      <div class="prose">
+        <p>Estou no 4º período de Sistemas de Informação na PUC Minas e direciono meus estudos para o desenvolvimento back-end com Java. Aprendo construindo: meus projetos passam por APIs REST com Spring Boot, persistência com JPA/Hibernate e JDBC, e bancos relacionais e MongoDB.</p>
+        <p>Gosto de entender o motivo de cada decisão, seja a divisão em camadas, a orientação a objetos, a segurança de uma API ou o modelo de dados, e não só fazer o código funcionar. Também tenho conhecimentos de JavaScript, HTML e CSS.</p>
+        <p>Procuro minha primeira oportunidade na área para aplicar o que estudo e aprender com um time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologias" class="block">
+    <div class="wrap">
+      <h2>Tecnologias e conhecimentos</h2>
+      <dl class="stack">
+        <div class="row main">
+          <dt>Back-end</dt>
+          <dd><ul class="tags"><li class="core">Java</li><li class="core">Spring Boot</li><li>Spring Data JPA</li><li>Hibernate</li><li>Spring Security</li><li>JDBC</li><li>APIs REST</li><li>JWT</li></ul></dd>
+        </div>
+        <div class="row">
+          <dt>Banco de dados</dt>
+          <dd><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQL</li></ul></dd>
+        </div>
+        <div class="row">
+          <dt>Ferramentas</dt>
+          <dd><ul class="tags"><li>Git</li><li>GitHub</li><li>Maven</li><li>Postman</li></ul></dd>
+        </div>
+        <div class="row soft">
+          <dt>Front-end <span>conhecimentos complementares</span></dt>
+          <dd><ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Supabase</li></ul></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projetos" class="block">
+    <div class="wrap">
+      <h2>Projetos em destaque</h2>
+
+      <article class="proj big">
+        <div class="proj-head">
+          <h3>Personal Finance API</h3>
+          <a class="repo" href="https://github.com/fabricio-vianna/personal-finance-api" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Ver repositório</a>
+        </div>
+        <p>API REST para gerenciamento financeiro pessoal, com usuários, categorias e transações. O objetivo foi praticar autenticação, autorização e organização em camadas em uma aplicação completa.</p>
+        <div class="cols">
+          <div><h4>Funcionalidades</h4><ul>
+            <li>Cadastro e login com token JWT</li>
+            <li>Gerenciamento de categorias e transações</li>
+            <li>Filtros por categoria, tipo e período</li>
+            <li>Relatórios de saldo, total por tipo e resumo mensal</li>
+          </ul></div>
+          <div><h4>Destaques técnicos</h4><ul>
+            <li>Spring Security com JWT e perfis USER e ADMIN</li>
+            <li>DTOs e tratamento global de exceções</li>
+            <li>Documentação dos endpoints com Swagger/OpenAPI</li>
+          </ul></div>
+        </div>
+        <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>JPA/Hibernate</li><li>PostgreSQL</li><li>Maven</li></ul>
+      </article>
+
+      <div class="duo">
+        <article class="proj">
+          <div class="proj-head">
+            <h3>Social Network API</h3>
+            <a class="repo" href="https://github.com/fabricio-vianna/social-network-api" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Repositório</a>
+          </div>
+          <p class="note">Projeto de estudo do curso Java COMPLETO (Nélio Alves)</p>
+          <p>API REST que simula uma rede social, com usuários, posts e comentários. Objetivo: praticar modelagem NoSQL e relacionamento entre documentos.</p>
+          <h4>Funcionalidades</h4>
+          <ul>
+            <li>CRUD de usuários</li>
+            <li>Posts e comentários</li>
+            <li>Busca por título, palavras-chave e intervalo de datas</li>
+          </ul>
+          <h4>Destaques técnicos</h4>
+          <ul><li>Spring Data MongoDB e arquitetura em camadas</li></ul>
+          <ul class="tags"><li>Java 17</li><li>Spring Boot</li><li>MongoDB</li><li>Maven</li></ul>
+        </article>
+
+        <article class="proj">
+          <div class="proj-head">
+            <h3>School Management</h3>
+            <a class="repo" href="https://github.com/fabricio-vianna/school-management-api" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Repositório</a>
+          </div>
+          <p class="note">Projeto de estudo, aplicação de console</p>
+          <p>Sistema de gestão acadêmica com acesso a dados via JDBC. Objetivo: praticar SQL, o padrão DAO e a separação em camadas.</p>
+          <h4>Funcionalidades</h4>
+          <ul>
+            <li>Alunos, professores, cursos e disciplinas</li>
+            <li>Matrículas e avaliações</li>
+            <li>Geração de boletim</li>
+          </ul>
+          <h4>Destaques técnicos</h4>
+          <ul><li>JDBC puro, com SQL escrito à mão e sem ORM</li><li>Interfaces DAO e implementações JDBC</li></ul>
+          <ul class="tags"><li>Java</li><li>JDBC</li><li>MySQL</li><li>DAO</li></ul>
+        </article>
+      </div>
+
+      <h2 class="sub">Outros projetos</h2>
+      <ul class="others">
+        <li>
+          <div><h3>TaskFlow API</h3><p>API REST com Spring Boot e JPA para usuários, produtos, categorias e pedidos, com relacionamentos entre entidades. Projeto de estudo do curso Java COMPLETO (Nélio Alves), com H2 em memória.</p></div>
+          <ul class="tags"><li>Java 17</li><li>Spring Boot</li><li>JPA</li><li>H2</li></ul>
+          <a class="repo" href="https://github.com/fabricio-vianna/taskflow-api" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Repositório</a>
+        </li>
+        <li>
+          <div><h3>Sistema de Xadrez</h3><p>Jogo de xadrez no console, com validação de jogadas, xeque, xeque-mate, roque, en passant, promoção e exceções próprias. Projeto de estudo do curso Java COMPLETO (Nélio Alves).</p></div>
+          <ul class="tags"><li>Java</li><li>POO</li><li>Exceções</li></ul>
+          <a class="repo" href="https://github.com/fabricio-vianna/chess-engine-java" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Repositório</a>
+        </li>
+        <li>
+          <div><h3>Abrigo de Animais</h3><p>Solução em JavaScript para um desafio técnico do programa de estágio START DB (DBServer): regras de adoção por brinquedos favoritos, limite de três animais por pessoa e testes automatizados.</p></div>
+          <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Jest</li></ul>
+          <a class="repo" href="https://github.com/fabricio-vianna/Animal-Shelter-Technical-Challenge" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Repositório</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="formacao" class="block">
+    <div class="wrap">
+      <h2>Formação e certificações</h2>
+      <div class="edu">
+        <div class="degree">
+          <h3>Bacharelado em Sistemas de Informação</h3>
+          <p>PUC Minas</p>
+          <p class="muted">Janeiro de 2025 a dezembro de 2028, atualmente no 4º período</p>
+        </div>
+        <ul class="certs">
+          <li><strong>Java COMPLETO: Programação Orientada a Objetos + Projetos</strong><span>Nélio Alves, Udemy</span></li>
+          <li><strong>Lógica de Programação com Java</strong><span>Udemy</span></li>
+          <li><strong>PUC-Tec: Projeto E-Bear (Inclusão Educacional e Gestão Escolar)</strong><span>PUC Minas</span></li>
+          <li><strong>Imersão IA</strong><span>Daxus</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="block">
+    <div class="wrap contact">
+      <h2>Contato</h2>
+      <p>Estou aberto a oportunidades de estágio em desenvolvimento Back-End Java no Brasil. Fale comigo por e-mail ou pelas redes abaixo.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=fab.vianna.1976@gmail.com&su=Contato%20pelo%20site" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Enviar e-mail</a>
+        <a class="btn" href="https://www.linkedin.com/in/fabricio-vianna/" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/fabricio-vianna" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+        <a class="btn" href="https://www.instagram.com/_fabricio.vianna_/" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><p>© 2026 Fabricio Vianna. Feito com HTML, CSS e JavaScript.</p><a href="#top">Voltar ao topo</a></div>
+</footer>
+</body>
+</html>

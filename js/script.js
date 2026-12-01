@@ -1,31 +1,36 @@
-function toggleTheme() {
-    document.body.classList.toggle("light-theme");
-    const icon = document.querySelector(".theme-toggle i");
-    if (document.body.classList.contains("light-theme")) {
-        icon.className = "fas fa-sun";
-    } else {
-        icon.className = "fas fa-moon";
+(function () {
+    "use strict";
+    var root = document.documentElement;
+    var themeBtn = document.getElementById("theme");
+    var menuBtn = document.getElementById("menu");
+    var nav = document.getElementById("nav");
+
+    function syncTheme() {
+        var light = root.dataset.theme === "light";
+        themeBtn.setAttribute("aria-label", light ? "Ativar tema escuro" : "Ativar tema claro");
+        themeBtn.querySelector("use").setAttribute("href", light ? "#i-moon" : "#i-sun");
     }
-}
 
-document.addEventListener("DOMContentLoaded", () => {
-    const track = document.querySelector(".carousel-track");
-    const nextBtn = document.querySelector(".next");
-    const prevBtn = document.querySelector(".prev");
-
-    let index = 0;
-
-    nextBtn.addEventListener("click", () => {
-        if (index < track.children.length - 1) {
-            index++;
-            track.style.transform = `translateX(-${index * 100}%)`;
-        }
+    themeBtn.addEventListener("click", function () {
+        root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+        try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+        syncTheme();
     });
 
-    prevBtn.addEventListener("click", () => {
-        if (index > 0) {
-            index--;
-            track.style.transform = `translateX(-${index * 100}%)`;
-        }
+    function setMenu(open) {
+        nav.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+    }
+
+    menuBtn.addEventListener("click", function () {
+        setMenu(menuBtn.getAttribute("aria-expanded") !== "true");
     });
-});
+    nav.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") setMenu(false);
+    });
+    document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") setMenu(false);
+    });
+
+    syncTheme();
+})();
